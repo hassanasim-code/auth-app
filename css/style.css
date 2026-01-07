@@ -8,3 +8,11 @@ input, button {
   padding: 10px;
   margin: 5px;
 }
+
+#loginForm, #signupForm {
+  display: inline-block;
+  margin: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+}
